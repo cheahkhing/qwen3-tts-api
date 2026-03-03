@@ -1,0 +1,18 @@
+# Qwen3-TTS API Server — Dependencies
+# Install: pip install -r requirements.txt
+
+# Core
+fastapi>=0.110.0
+uvicorn>=0.27.0
+pydantic>=2.0.0
+
+# TTS model
+qwen-tts @ git+https://github.com/QwenLM/Qwen3-TTS.git
+
+# PyTorch (CUDA 12.6) — install separately if needed:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu126
+
+# Audio
+soundfile>=0.12.0
+librosa>=0.10.0
+numpy>=1.24.0
